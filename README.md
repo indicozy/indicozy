@@ -15,4 +15,12 @@ Contributing to:
 - [basalt](https://github.com/jesdga95/basalt): local LLM inference engine
 - [macroquad](https://github.com/not-fl3/macroquad): Rust game engine
 
+Previously:
+
+- jobs ai (2025): matched candidates from enbek.kz to jobs
+- [notes_parser](https://github.com/indicozy/notes_parser) (2023): turns a folder of Markdown notes into a linked graph for a website
+- op-onai (2022-2023): learning platform with cohorts, assessments and certificates
+- [octb](https://github.com/indicozy/octb) (2022): Telegram bot for communities, with a marketplace
+- [wmtm](https://github.com/indicozy/wmtm) (2021-2022): theme manager for Sway, written in Bash
+
 Notes: [indicozy.dev](https://indicozy.dev)
