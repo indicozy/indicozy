@@ -1,16 +1,13 @@
-### Hi there 👋
+17 December 2026
 
-<!--
-**indicozy/indicozy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Working on:
 
-Here are some ideas to get you started:
+- [gravel.kz](https://gravel.kz): gravel bikes in Kazakhstan
+- [razdor](https://github.com/indicozy/razdor): open engine for the 2004 RPG Discord Times
+- [imgtune](https://github.com/indicozy/imgtune): finds wasted bytes on web pages
+- [stolik](https://github.com/indicozy/stolik): Claude Code from Telegram or Discord
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Contributing to:
+
+- [basalt](https://github.com/jesdga95/basalt): local LLM inference engine
+- [macroquad](https://github.com/not-fl3/macroquad): Rust game engine
